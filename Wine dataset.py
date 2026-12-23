@@ -77,9 +77,9 @@ class DataDriftMonitor():
 
             print('=' * 60)
             if drift_detected:
-                print('🚨 OVERALL STATUS: DATA DRIFT DETECTED! Your model may be decaying.')
+                print('OVERALL STATUS: DATA DRIFT DETECTED! Your model may be decaying.')
             else:
-                print('✅ OVERALL STATUS: NORMAL. The live data matches your training history.')
+                print('OVERALL STATUS: NORMAL. The live data matches your training history.')
             print('=' * 60 + '\n')
 
         return drift_detected, pd.DataFrame(drift_report).T
